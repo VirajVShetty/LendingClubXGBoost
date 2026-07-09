@@ -99,6 +99,7 @@ grade, DTI bracket, and FICO bracket to show where the model is strongest
 and weakest — the kind of sub-population breakdown a model risk review
 looks for.
 
+<!---
 ## Extensions
 
 - Swap fuzzy augmentation for **parceling** or **score-based extrapolation**
@@ -108,3 +109,4 @@ looks for.
 - Add population stability index (PSI) monitoring between accepted and
   reject-inferred score distributions over time
 - Wrap the final model in a small scoring API
+-->
